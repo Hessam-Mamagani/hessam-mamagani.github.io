@@ -4,23 +4,26 @@
   <meta charset="utf-8">
   <title>Redirecting...</title>
   <script type="text/javascript">
-    // Single Page Apps for GitHub Pages
-    // MIT License
-    // https://github.com/rafgraph/spa-github-pages
-    var segmentCount = 1;
-    var l = window.location;
-    var repo = '/hessam-mamagani';
-    
-    l.replace(
-      l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
-      l.pathname.split('/').slice(0, 1 + segmentCount).join('/') + repo + '/?/' +
-      l.pathname.slice(1).split('/').slice(segmentCount).join('/').replace(/&/g, '~and~') +
-      (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
-      l.hash
-    );
+    // Single Page Apps for GitHub Pages (root user site: pathSegmentsToKeep = 0)
+    // MIT License — https://github.com/rafgraph/spa-github-pages
+    (function () {
+      var l = window.location;
+      var staticExts = /\.(pdf|png|jpg|jpeg|gif|svg|ico|webp|json|xml|txt|css|js|woff2?)$/i;
+      if (staticExts.test(l.pathname)) return;
+      if (/^\/radar(?:\/|$)/i.test(l.pathname) || l.search.indexOf("?/") === 0) {
+        l.replace(l.protocol + "//" + l.hostname + (l.port ? ":" + l.port : "") + "/");
+        return;
+      }
+      var path = l.pathname.slice(1).replace(/&/g, "~and~");
+      var query = l.search ? "&" + l.search.slice(1).replace(/&/g, "~and~") : "";
+      l.replace(
+        l.protocol + "//" + l.hostname + (l.port ? ":" + l.port : "") +
+        "/?/" + path + query + l.hash
+      );
+    })();
   </script>
 </head>
 <body>
   Redirecting to home page...
 </body>
-</html> 
+</html>
