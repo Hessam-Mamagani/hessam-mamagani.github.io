@@ -10,9 +10,9 @@
 
 ### Executive Summary
 
-Senior Software Engineer, Full-Stack Architect, and Engineering Leader with **15+ years of engineering, project management, and technical leadership experience** and **5+ years architecting and delivering enterprise software platforms, ERP/SAP automations, and Agentic AI ecosystems**.
+Senior Full-Stack .NET Software Engineer & AI Solutions Architect with **15+ years of engineering leadership** and **6+ years in software development, technical instruction (1,500+ live hours), and enterprise IT/web systems** — including end-to-end production architecture at **Pilz Türkiye (Pilz GmbH & Co. KG)**.
 
-At **Pilz Türkiye (Pilz GmbH & Co. KG)**, I architected and delivered **5 mission-critical enterprise platforms end-to-end** from the ground up — spanning **1,190+ RESTful API endpoints**, **102 backend controllers**, **215+ EF Core database entities**, **real-time SignalR hubs**, **SAP GUI & Playwright RPA pipelines**, and **multi-LLM Agentic RAG orchestration** (**OpenAI GPT + Anthropic Claude**). Independently, I build and publish open-source **SEP-1865 MCP Apps** and IDE developer tools on **npm**, **PyPI**, the **Official MCP Registry**, **Glama**, and **VS Marketplace**.
+At **Pilz Türkiye**, I architected and delivered **5 mission-critical enterprise platforms end-to-end** from the ground up — spanning **1,200+ RESTful API endpoints**, **104 backend controllers**, **215+ EF Core database entities**, **real-time SignalR hubs**, **SAP GUI & Playwright RPA pipelines**, and **multi-LLM Agentic RAG orchestration** (**OpenAI GPT + Anthropic Claude**). Independently, I build and publish open-source **SEP-1865 MCP Apps** and IDE developer tools on **npm**, **PyPI**, the **Official MCP Registry**, **Glama**, and **VS Marketplace**.
 
 ---
 
@@ -30,10 +30,10 @@ At **Pilz Türkiye (Pilz GmbH & Co. KG)**, I architected and delivered **5 missi
 
 | Platform | Role & Architecture | Tech Stack | Production Scale & Impact |
 | :--- | :--- | :--- | :--- |
-| **PilzPortal** *(Enterprise CRM, ERP, Quoting, SAP & GİB e-Invoicing)* | Lead Architect & Sole Full-Stack Developer | `.NET 10 / 9`, `C#`, `React 19`, `SQL Server`, `EF Core`, `SignalR`, `WebAuthn/FIDO2`, `Sovos SOAP`, `OpenAI + Claude` | **476+ API endpoints**, **150+ DB tables**, 35+ React modules; unified Sales, Engineering, Services, Finance & Logistics; **reduced quote-to-invoice turnaround by 65%** |
-| **EvenTracer** *(Enterprise Event, Expense, Task & Executive BI)* | Lead Architect & Full-Stack Developer | `Next.js 16`, `React 19`, `TypeScript`, `ASP.NET Core (.NET 10)`, `EF Core`, `Tailwind CSS 4`, `SignalR`, `PWA` | **355+ API endpoints**, **33+ DB tables**, **2,525+ trade-fair & corporate users**; **cut field lead-to-CRM time by 80%** |
-| **InsightfulAI** *(Agentic NL-to-SQL & Enterprise RAG Platform)* | AI & Full-Stack Architect | `.NET 10`, `React 19`, `TypeScript`, `Semantic Kernel`, `OpenAI`, `Claude`, `SQL Server`, `SignalR` | **192+ API endpoints**, **18+ DB tables**; translates natural-language business questions into validated SQL & executive charts in seconds |
-| **WebRunner** *(SAP GUI & CRM RPA Orchestration Engine)* | Lead RPA & Systems Architect | `.NET 9 / 8`, `React 18`, `TypeScript`, `SAP GUI Scripting (COM)`, `Playwright`, `SignalR`, `SQLite` | **102+ API endpoints**, **40+ automated workflows**; automated SAP order creation, delivery tracking & invoicing, **cutting manual ERP entry by 90%** |
+| **PilzPortal** *(Enterprise CRM, ERP, Quoting, SAP & GİB e-Invoicing)* | Lead Architect & Full-Stack Developer | `.NET 10 / 9`, `C#`, `React 19`, `SQL Server`, `EF Core`, `SignalR`, `WebAuthn/FIDO2`, `Sovos SOAP`, `OpenAI + Claude` | **800+ API endpoints (804 audited)**, **150+ DB tables**, 35+ React modules; unified Sales, Engineering, Services, Finance & Logistics; **improved operational efficiency by 80%+** |
+| **EvenTracer** *(Enterprise Event, Expense, Task & Executive BI)* | Lead Architect & Full-Stack Developer | `Next.js 16`, `React 19`, `TypeScript`, `ASP.NET Core (.NET 10)`, `EF Core`, `Tailwind CSS 4`, `SignalR`, `PWA` | **355+ API endpoints**, **33+ DB tables**, **2,525+ trade-fair & corporate users** across 11 events; **9,045 CRM accounts**; **cut field lead-to-CRM time by 80%** |
+| **InsightfulAI** *(Agentic NL-to-SQL & Enterprise RAG Platform)* | AI & Full-Stack Architect | `.NET 10`, `React 19`, `TypeScript`, `Semantic Kernel`, `OpenAI`, `Claude`, `SQL Server`, `SignalR` | **192+ API endpoints**, **18+ DB tables**; citation-grounded RAG & NL-to-SQL cutting technical response time by **75%+** (with **80%** token savings via deterministic-first routing) |
+| **WebRunner** *(SAP GUI & CRM RPA Orchestration Engine)* | Lead RPA & Systems Architect | `.NET 9 / 8`, `React 18`, `TypeScript`, `SAP GUI Scripting (COM)`, `Playwright`, `SignalR`, `SQLite` | **31 automated RPA commands** across **23 SAP T-codes** (`VA01`, `VF01`, `XD01`); automated SAP order creation, delivery tracking & GİB e-Invoicing, **cutting order-to-invoice time by 80%+** |
 | **SafetyExpertAI & n8n Agents** *(Machinery Safety RAG & Automation)* | AI Solutions Architect | `Python`, `FastAPI`, `n8n`, `Vector Embeddings`, `RAG`, `Docker`, `Webhooks` | Automated EN ISO 13849-1 / IEC 62061 compliance lookup & cross-system webhook orchestration |
 
 ---
