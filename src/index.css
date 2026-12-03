@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-800 dark:bg-[#050811] dark:text-slate-100 transition-colors duration-300;
+  }
+}
+
+.card-elevated {
+  box-shadow:
+    0 12px 30px -8px rgba(15, 23, 42, 0.11),
+    0 4px 12px -2px rgba(79, 70, 229, 0.08);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.card-elevated:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 24px 50px -10px rgba(79, 70, 229, 0.24),
+    0 10px 24px -6px rgba(37, 99, 235, 0.14);
+}
+
+.dark .card-elevated {
+  box-shadow:
+    0 14px 36px -6px rgba(0, 0, 0, 0.65),
+    0 2px 10px rgba(56, 189, 248, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.dark .card-elevated:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 24px 54px -6px rgba(0, 0, 0, 0.82),
+    0 0 32px -4px rgba(56, 189, 248, 0.30),
+    0 0 0 1px rgba(56, 189, 248, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+@keyframes portraitFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+.portrait-float {
+  animation: portraitFloat 6s ease-in-out infinite;
+}
+
+.hero-obsidian {
+  background-color: #050811;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(125, 211, 252, 0.08) 1px, transparent 0),
+    radial-gradient(880px 500px at 12% 0%, rgba(14, 165, 233, 0.18), transparent 58%),
+    radial-gradient(820px 500px at 90% 10%, rgba(16, 185, 129, 0.13), transparent 58%),
+    radial-gradient(760px 480px at 50% 95%, rgba(29, 78, 216, 0.14), transparent 60%),
+    linear-gradient(165deg, #07122b 0%, #0b1c40 46%, #050811 100%);
+  background-size: 26px 26px, auto, auto, auto, auto;
+}
+
+.hero-daylight {
+  background-color: #112d6e;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(191, 219, 254, 0.14) 1px, transparent 0),
+    radial-gradient(920px 520px at 10% 0%, rgba(56, 189, 248, 0.28), transparent 58%),
+    radial-gradient(860px 520px at 92% 10%, rgba(59, 130, 246, 0.34), transparent 60%),
+    radial-gradient(760px 460px at 55% 100%, rgba(37, 99, 235, 0.26), transparent 62%),
+    linear-gradient(145deg, #0e255c 0%, #173d94 48%, #12317a 100%);
+  background-size: 26px 26px, auto, auto, auto, auto;
+}
+
+@layer components {
+  /* Optimize rendering performance with hardware acceleration */
+  .hardware-accelerated {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+
+  /* Improve scroll performance */
+  .optimize-scroll {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+}
+
+/* Only animate if user doesn't prefer reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .animate-on-scroll {
+    @apply transition-all duration-700 transform;
+  }
+
+  .fade-in-up {
+    @apply opacity-0 translate-y-10;
+  }
+
+  .fade-in-up.appear {
+    @apply opacity-100 translate-y-0;
+  }
+}
+
+/* Fix layout shift by setting image heights */
+img {
+  @apply h-auto;
+}
+
+/* Fix scroll on mobile */
+html, body {
+  @apply overflow-x-hidden;
+  width: 100%;
+}
+
+/* Add loading state to buttons */
+.btn-loading {
+  @apply relative overflow-hidden;
+}
+
+.btn-loading::after {
+  content: "";
+  @apply absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent;
+  animation: loading-shimmer 1.5s infinite;
+}
+
+@keyframes loading-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}

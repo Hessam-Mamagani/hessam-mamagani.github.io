@@ -1,0 +1,8 @@
+# Allow public portfolio crawlers while disallowing private/gated routes
+User-agent: *
+Allow: /
+Disallow: /radar/
+Disallow: /showcase/
+
+# Sitemap location
+Sitemap: https://hessam-mamagani.github.io/sitemap.xml
