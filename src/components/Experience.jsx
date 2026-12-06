@@ -80,14 +80,16 @@ export default function Experience({ lang = "en" }) {
                 }}
               >
                 <div className="hidden md:flex flex-shrink-0 w-16 items-start justify-center pt-2">
-                  <motion.div
-                    initial={{ scale: 0.7, opacity: 0 }}
-                    animate={inView ? { scale: 1, opacity: 1 } : { scale: 0.7, opacity: 0 }}
-                    transition={{ duration: 0.45, delay: index * 0.14 + 0.1 }}
-                    className={`w-10 h-10 rounded-xl ${meta.badgeStyle} flex items-center justify-center shadow-md z-10`}
-                  >
-                    <Icon className="w-5 h-5" />
-                  </motion.div>
+                  <div className="rounded-xl bg-slate-100 dark:bg-[#050811] z-10">
+                    <motion.div
+                      initial={{ scale: 0.7, opacity: 0 }}
+                      animate={inView ? { scale: 1, opacity: 1 } : { scale: 0.7, opacity: 0 }}
+                      transition={{ duration: 0.45, delay: index * 0.14 + 0.1 }}
+                      className={`w-10 h-10 rounded-xl ${meta.badgeStyle} flex items-center justify-center shadow-md`}
+                    >
+                      <Icon className="w-5 h-5" />
+                    </motion.div>
+                  </div>
                 </div>
 
                 <div className="flex-1 bg-white dark:bg-slate-900/80 rounded-2xl p-6 card-elevated border border-slate-200/90 dark:border-slate-800/90 hover:border-indigo-400 dark:hover:border-sky-400/50">
