@@ -147,7 +147,7 @@ export default function Navigation({
               {t.showcase}
             </a>
             <a
-              href="/cv/Hessam_Mamagani_CV_EN.pdf"
+              href={`/cv/Hessam_Mamagani_CV_EN.pdf?v=${__CV_VERSION__}`}
               target="_blank"
               rel="noreferrer"
               className={`h-8 px-2.5 rounded-lg text-xs font-semibold inline-flex items-center transition-all ${
@@ -159,7 +159,7 @@ export default function Navigation({
               CV (EN)
             </a>
             <a
-              href="/cv/Hessam_Mamagani_CV_TR.pdf"
+              href={`/cv/Hessam_Mamagani_CV_TR.pdf?v=${__CV_VERSION__}`}
               target="_blank"
               rel="noreferrer"
               className={`h-8 px-2.5 rounded-lg text-xs font-semibold inline-flex items-center border transition-all ${
@@ -329,7 +329,7 @@ export default function Navigation({
                 </a>
                 <div className="grid grid-cols-2 gap-2.5">
                   <a
-                    href="/cv/Hessam_Mamagani_CV_EN.pdf"
+                    href={`/cv/Hessam_Mamagani_CV_EN.pdf?v=${__CV_VERSION__}`}
                     target="_blank"
                     rel="noreferrer"
                     className="min-h-[44px] inline-flex items-center justify-center px-3 bg-slate-900 dark:bg-sky-700 text-white rounded-lg text-sm font-semibold"
@@ -337,7 +337,7 @@ export default function Navigation({
                     CV (EN)
                   </a>
                   <a
-                    href="/cv/Hessam_Mamagani_CV_TR.pdf"
+                    href={`/cv/Hessam_Mamagani_CV_TR.pdf?v=${__CV_VERSION__}`}
                     target="_blank"
                     rel="noreferrer"
                     className="min-h-[44px] inline-flex items-center justify-center px-3 bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100 border border-slate-300 dark:border-slate-700 rounded-lg text-sm font-semibold"

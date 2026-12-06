@@ -70,6 +70,9 @@ const copyExtraFiles = () => {
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  define: {
+    __CV_VERSION__: JSON.stringify(Date.now().toString(36)),
+  },
   plugins: [
     react(),
     copyExtraFiles(),

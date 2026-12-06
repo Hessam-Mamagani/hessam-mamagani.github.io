@@ -387,7 +387,7 @@ export default function Portfolio() {
                 {t.hero.ctaWork}
               </motion.a>
               <motion.a
-                href="/cv/Hessam_Mamagani_CV_EN.pdf"
+                href={`/cv/Hessam_Mamagani_CV_EN.pdf?v=${__CV_VERSION__}`}
                 target="_blank"
                 rel="noreferrer"
                 whileHover={{ scale: 1.02 }}
@@ -398,7 +398,7 @@ export default function Portfolio() {
                 {t.hero.cvEn}
               </motion.a>
               <motion.a
-                href="/cv/Hessam_Mamagani_CV_TR.pdf"
+                href={`/cv/Hessam_Mamagani_CV_TR.pdf?v=${__CV_VERSION__}`}
                 target="_blank"
                 rel="noreferrer"
                 whileHover={{ scale: 1.02 }}
@@ -778,7 +778,7 @@ export default function Portfolio() {
                 {t.nav.showcase}
               </a>
               <a
-                href="/cv/Hessam_Mamagani_CV_EN.pdf"
+                href={`/cv/Hessam_Mamagani_CV_EN.pdf?v=${__CV_VERSION__}`}
                 target="_blank"
                 rel="noreferrer"
                 className="text-xs font-semibold text-slate-300 hover:text-white border border-slate-700 px-3 py-1.5 rounded-lg transition-colors"
@@ -786,7 +786,7 @@ export default function Portfolio() {
                 CV (EN)
               </a>
               <a
-                href="/cv/Hessam_Mamagani_CV_TR.pdf"
+                href={`/cv/Hessam_Mamagani_CV_TR.pdf?v=${__CV_VERSION__}`}
                 target="_blank"
                 rel="noreferrer"
                 className="text-xs font-semibold text-slate-300 hover:text-white border border-slate-700 px-3 py-1.5 rounded-lg transition-colors"
