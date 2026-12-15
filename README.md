@@ -10,7 +10,7 @@
 
 ### Executive Summary
 
-Senior Full-Stack .NET Software Engineer & AI Solutions Architect with **15+ years of engineering leadership** and **8+ years across IT, software development and technical instruction (1,500+ live hours)** — including end-to-end production architecture at **Pilz Türkiye (Pilz GmbH & Co. KG)**.
+Senior Full-Stack .NET Software Engineer & AI Solutions Architect with **15+ years of engineering leadership** and **6+ years in software development, technical instruction (1,500+ live hours), and enterprise IT/web systems** — including end-to-end production architecture at **Pilz Türkiye (Pilz GmbH & Co. KG)**.
 
 At **Pilz Türkiye**, I architected and delivered **5 mission-critical enterprise platforms end-to-end** from the ground up — spanning **1,200+ RESTful API endpoints**, **104 backend controllers**, **215+ EF Core database entities**, **real-time SignalR hubs**, **SAP GUI & Playwright RPA pipelines**, and **multi-LLM Agentic RAG orchestration** (**OpenAI GPT + Anthropic Claude**). Independently, I build and publish open-source **SEP-1865 MCP Apps** and IDE developer tools on **npm**, **PyPI**, the **Official MCP Registry**, **Glama**, and **VS Marketplace**.
 

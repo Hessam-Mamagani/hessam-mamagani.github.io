@@ -15,7 +15,7 @@ export const TRANSLATIONS = {
       eyebrow: ".NET 10 · React 19 · Next.js 16 · Azure · Enterprise AI & SAP RPA",
       role: "Senior Full-Stack Engineer · AI & Solutions Architect",
       summary:
-        "15+ years of engineering leadership and 8+ years across IT, software development and technical instruction (1,500+ live hours) — architect of 5 production platforms (1,200+ APIs) at Pilz Türkiye plus 3 published open-source MCP & IDE tools.",
+        "15+ years of engineering leadership and 6+ years in software development, technical instruction (1,500+ live hours), and enterprise IT/web systems — architect of 5 production platforms (1,200+ APIs) at Pilz Türkiye plus 3 published open-source MCP & IDE tools.",
       ctaShowcase: "Architecture Showcase",
       ctaWork: "View My Work",
       cvEn: "CV (EN)",
@@ -25,7 +25,7 @@ export const TRANSLATIONS = {
       kicker: "ABOUT ME",
       heading: "End-to-End Enterprise Architecture & AI Engineering",
       subheading: "Senior Full-Stack Engineer & AI Solutions Architect",
-      p1Prefix: "With 8+ years across IT, software development and technical instruction and 15+ years in engineering, I architect and deliver enterprise systems end-to-end. At Pilz Türkiye, I built ",
+      p1Prefix: "With 6+ years in software development, 1,500+ hours of technical instruction, and 15+ years of engineering leadership, I architect and deliver enterprise systems end-to-end. At Pilz Türkiye, I built ",
       p1Mid1: " and ",
       p1Mid2: " backed by ",
       p1Mid3: " (central FIDO2/QR IdP & AI) and ",
@@ -48,7 +48,7 @@ export const TRANSLATIONS = {
           period: "Aug 2024 – Present",
           highlights: [
             "Architected and built 2 flagship enterprise platforms (PilzPortal, EvenTracer) plus 2 shared engines (InsightfulAI Identity/AI & WebRunner SAP RPA) and n8n NL-to-SQL workflows",
-            "Engineered 1,200+ REST API endpoints, 9 autonomous background services, 199-flag RBAC, and passwordless FIDO2/WebAuthn + zero-app camera QR login",
+            "Engineered 1,190+ REST API endpoints, 9 autonomous background services, 199-flag RBAC, and passwordless FIDO2/WebAuthn + zero-app camera QR login",
             "Delivered Agentic AI & RAG orchestration (OpenAI GPT + Anthropic Claude) with hands-free iOS factory Voice AI and 3-stage AI lead enrichment cutting token spend by 80%",
             "Built hybrid SAP GUI (32-bit x86 COM Interop) & Playwright CRM RPA across 23 T-codes with Sovos GİB e-Invoicing, live TCMB auto-healing, and real-time SignalR hubs",
           ],
@@ -67,13 +67,13 @@ export const TRANSLATIONS = {
         },
         {
           title: "Independent Full-Stack Developer & Technical Instructor",
-          subtitle: "Web application development and mentoring",
+          subtitle: "Relocation & Full-Time Software Engineering Transition",
           company: "Independent Engineering & Mentoring",
-          location: "Remote",
-          period: "Feb 2021 – Jul 2023",
+          location: "Istanbul, Türkiye / Remote",
+          period: "Nov 2020 – Jul 2023",
           highlights: [
-            "Built web applications with C#, ASP.NET Core, Entity Framework Core, React, TypeScript and SQL Server",
-            "Mentored developers and led hands-on workshops in .NET and React",
+            "Transitioned full-time into modern C# / .NET, React, TypeScript, and SQL Server web application architecture following relocation to Türkiye",
+            "Delivered technical software mentoring, hands-on .NET/React curriculum workshops, and freelance full-stack web builds",
           ],
         },
         {
@@ -216,7 +216,7 @@ export const TRANSLATIONS = {
       eyebrow: ".NET 10 · React 19 · Next.js 16 · Azure · Kurumsal YZ ve SAP RPA",
       role: "Kıdemli Full-Stack Yazılım Mühendisi · Yapay Zeka ve Çözüm Mimarı",
       summary:
-        "15+ yıllık mühendislik liderliği ve BT, yazılım geliştirme ve teknik eğitmenlik alanlarında 8+ yıllık deneyim (1.500+ saat canlı eğitim) — Pilz Türkiye'de 5 canlı kurumsal platform (1.200+ API) ve yayında olan 3 açık kaynak MCP ve IDE geliştirici ürünü.",
+        "15+ yıllık mühendislik liderliği ve 6+ yıllık yazılım geliştirme, teknik eğitmenlik (1.500+ canlı saat) ile kurumsal BT/web deneyimi — Pilz Türkiye'de 5 canlı kurumsal platform (1.200+ API) ve yayında olan 3 açık kaynak MCP ve IDE geliştirici ürünü.",
       ctaShowcase: "Mimari Sunumu Aç",
       ctaWork: "Projeleri İncele",
       cvEn: "CV (EN)",
@@ -226,7 +226,7 @@ export const TRANSLATIONS = {
       kicker: "HAKKIMDA",
       heading: "Uçtan Uca Kurumsal Mimari ve Yapay Zeka Mühendisliği",
       subheading: "Kıdemli Full-Stack Mühendisi ve Yapay Zeka Çözüm Mimarı",
-      p1Prefix: "BT, yazılım geliştirme ve teknik eğitmenlik alanlarında 8 yılı aşan deneyimimle kurumsal sistemleri uçtan uca tasarlıyorum. Pilz Türkiye'de ",
+      p1Prefix: "6+ yıllık yazılım geliştirme, 1.500+ saatlik teknik eğitmenlik ve 15+ yıllık mühendislik liderliği deneyimimle kurumsal sistemleri uçtan uca tasarlıyorum. Pilz Türkiye'de ",
       p1Mid1: " ve ",
       p1Mid2: " platformlarını, ",
       p1Mid3: " (merkezi FIDO2/QR kimlik ve YZ) ile ",
@@ -249,7 +249,7 @@ export const TRANSLATIONS = {
           period: "Ağu 2024 – Günümüz",
           highlights: [
             "2 ana kurumsal platform (PilzPortal, EvenTracer), 2 ortak motor (InsightfulAI Kimlik/YZ ve WebRunner SAP RPA) ile n8n Doğal Dil SQL akışlarını sıfırdan mimarilendirip canlıya aldım",
-            "1.200+ REST API ucu, 9 otonom arka plan servisi, 199 kurallı RBAC yetkilendirme, şifresiz FIDO2 Passkey ve uygulamasız telefon kamerası QR giriş sistemi geliştirdim",
+            "1.190+ REST API ucu, 9 otonom arka plan servisi, 199 kurallı RBAC yetkilendirme, şifresiz FIDO2 Passkey ve uygulamasız telefon kamerası QR giriş sistemi geliştirdim",
             "OpenAI GPT + Anthropic Claude orkestrasyonuyla fabrika sahası için sesli talep oluşturma ve token maliyetini %80 düşüren 3 aşamalı yapay zeka veri zenginleştirme hunisi kurdum",
             "32-bit SAP GUI COM (SapHelper) ve Playwright CRM botlarıyla 23 SAP T-kodu, Sovos GİB e-Fatura entegrasyonu, TCMB otomatik kur kurtarma ve anlık SignalR altyapısı teslim ettim",
           ],
@@ -268,13 +268,13 @@ export const TRANSLATIONS = {
         },
         {
           title: "Bağımsız Full-Stack Yazılım Geliştirici ve Teknik Eğitmen",
-          subtitle: "Web uygulamaları ve teknik mentorluk",
+          subtitle: "Türkiye'ye Yerleşim ve Tam Zamanlı Yazılım Mühendisliği Geçişi",
           company: "Bağımsız Yazılım Geliştirme ve Mentorluk",
-          location: "Uzaktan",
-          period: "Şub 2021 – Tem 2023",
+          location: "İstanbul, Türkiye / Uzaktan",
+          period: "Kas 2020 – Tem 2023",
           highlights: [
-            "C#, ASP.NET Core, Entity Framework Core, React, TypeScript ve SQL Server ile web uygulamaları geliştirdim",
-            "Yazılım geliştiricilere mentorluk yaptım ve uygulamalı .NET ve React atölyeleri düzenledim",
+            "Türkiye'ye yerleşim sürecinde modern C# / .NET, React, TypeScript ve SQL Server web uygulaması mimarisine tam zamanlı geçiş yaptım",
+            "Uygulamalı .NET / React teknik mentorluk programları ve bağımsız kurumsal web projeleri geliştirdim",
           ],
         },
         {
