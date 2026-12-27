@@ -57,4 +57,7 @@ coverage
 .cache 
 .vite/deps_temp_d4a6ae26/package.json
 /.vite
-docs/codex/portfolio-first.md
+
+# Local development plans and progress
+/docs/codex/
+/docs/PORTFOLIO_STATUS.md
